@@ -30,8 +30,9 @@
 ## 📈 Estudos/Atividades em andamento
 
 <!--START_SECTION:activity-->
-1. 🚀 Aprimorando conhecimentos em automação WEB com Selenium e Java + Cucumber
+1. 🚀 Desenvolvendo a aprimorando projetos Web, API Rest e Mobile para automação em Java.
 2. 📖 Estudando para a certificação CTFL
+3. 💻 Estudando a linguagem de TypeScript
 <!--END_SECTION:activity-->
 
 ---
